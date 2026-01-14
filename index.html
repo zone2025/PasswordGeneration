@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>随机密码生成器</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🔐 随机密码生成器</h1>
+    <p class="subtitle">一次生成 10 条密码，点击即可复制</p>
+
+    <div class="card">
+      <h2>生成设置</h2>
+
+      <div class="options">
+        <label><input type="checkbox" id="includeUppercase" checked> 大写字母</label>
+        <label><input type="checkbox" id="includeLowercase" checked> 小写字母</label>
+        <label><input type="checkbox" id="includeNumbers" checked> 数字</label>
+        <label><input type="checkbox" id="includeSymbols"> 特殊符号</label>
+        <label><input type="checkbox" id="allowRepeats" checked> 允许重复字符</label>
+      </div>
+
+      <div class="length-control">
+        <span>密码长度：</span>
+        <input type="range" id="lengthRange" min="4" max="64" value="12">
+        <input type="number" id="lengthNumber" min="4" max="64" value="12">
+      </div>
+
+      <div id="errorMessage" class="error"></div>
+
+      <button id="generateBtn" class="btn">生成 10 条密码</button>
+    </div>
+
+    <div class="card">
+      <h2>生成结果</h2>
+      <ul id="resultsList" class="results"></ul>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
